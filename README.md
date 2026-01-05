@@ -1,4 +1,4 @@
-# User Behavior Analysis (Basics)
+# User Behavior Analysis
 A lean, end-to-end example of taking raw shopping data to insights with Python, SQL, and Power BI.
 
 ## Files
